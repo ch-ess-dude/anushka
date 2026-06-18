@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Miss CEO!</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative floating shapes. Edit or remove these freely. -->
+  <div class="party-bg" aria-hidden="true">
+    <span class="sparkle sparkle-one">✦</span>
+    <span class="sparkle sparkle-two">♡</span>
+    <span class="sparkle sparkle-three">✧</span>
+    <span class="balloon balloon-one"></span>
+    <span class="balloon balloon-two"></span>
+  </div>
+
+  <main class="birthday-card">
+    <!-- Main text: edit Anushka's birthday copy here. -->
+    <p class="eyebrow">heyyooo</p>
+    <h1>Happy Birthday, ms. CEO!</h1>
+    <p class="subtext">Have a great day</p>
+
+    <section class="gift-zone" aria-labelledby="gift-title">
+      <h2 id="gift-title">Pull the ribbon to open your present</h2>
+      <p class="hint">Drag the bow sideways!</p>
+
+      <!-- Interactive present box. The ribbon handle is draggable. -->
+      <div class="gift" id="gift" aria-live="polite">
+        <button class="ribbon-handle" id="ribbonHandle" type="button" aria-label="Drag or click to open the present">
+          <span class="bow bow-left"></span>
+          <span class="bow bow-right"></span>
+          <span class="knot"></span>
+        </button>
+        <div class="gift-lid"></div>
+        <div class="gift-box">
+          <span class="vertical-ribbon"></span>
+          <span class="horizontal-ribbon"></span>
+          <span class="shine"></span>
+        </div>
+      </div>
+
+      <div class="drag-meter" aria-hidden="true">
+        <span id="dragProgress"></span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal message: replace this placeholder with your custom note later. -->
+  <div class="modal" id="messageModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Close message">×</button>
+      <p class="modal-kicker">A note for Anushka</p>
+      <h2 id="modalTitle"></h2>
+      <p>
+       heyy happy birthdayy, meeting you was geniuinely a high point of my life, genuinely the absolute symbiosis we capable of is insanee, talking to you are the peaks of my day hands down, and the impressiveness, well that is unheard of, well anywayy, heres to movie nightts, jam seshess, and a whole load of fun which you always are, have a great dayy tomorrow, looking forward to monday!
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
